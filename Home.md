@@ -12,7 +12,7 @@ A weighted Directed graph G with M nodes is maintained in memory by Map (Key as 
 
 ###Algorithm Steps 
 	
-    1.Initialize DEPTH_FIRST_TRAVERSE_STACK by pushing starting node onto stack
+    1.Initialize DEPTH_FIRST_TRAVERSE_STACK by pushing starting node from GRAPH_MAP onto stack
     2.Set STARTING_NODE = Node A, DESTINATION_NODE = Node B
     3.Repeat Step 4 to 7 until DEPTH_FIRST_TRAVERSE_STACK is not Empty
         4.SET CURRENT_NODE = PEEK[TOP_NODE] from DEPTH_FIRST_TRAVERSE_STACK
