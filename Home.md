@@ -18,7 +18,7 @@ A weighted Directed graph G with M nodes is maintained in memory by Map (Key as 
         4.SET CURRENT_NODE = PEEK[TOP_NODE] from DEPTH_FIRST_TRAVERSE_STACK
         5.IF CURRENT_NODE == DESTINATION_NODE Then
              PUSH[CURRENT_NODE] onto BUILD_PATH_STACK
-             PUT Path from BUILD_PATH_STACK as Key and Total Weight of path as value into MAP_ALL_POSSIBLE_PATHS_BETWEEN_TWO_NODES  
+             PUT Path i.e. list of nodes from BUILD_PATH_STACK as Key and Total Weight of path as value into MAP_ALL_POSSIBLE_PATHS_BETWEEN_TWO_NODES  
              POP[CURRENT_NODE] from BUILD_PATH_STACK & DEPTH_FIRST_TRAVERSE_STACK
           ELSE
                 6.IF Size of BUILD_PATH_STACK is > 0 And BUILD_PATH_STACK[TOP] ==DEPTH_FIRST_TRAVERSE_STACK[TOP] then: 
